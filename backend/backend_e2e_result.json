@@ -1,0 +1,174 @@
+﻿{
+    "adminComplaints":  {
+                            "Count":  2,
+                            "Success":  true,
+                            "Response":  {
+                                             "value":  [
+                                                           {
+                                                               "id":  1,
+                                                               "title":  "E2E PowerShell Test Complaint",
+                                                               "description":  "Created by automated E2E PowerShell script",
+                                                               "category":  "Test",
+                                                               "status":  "PENDING",
+                                                               "department":  null,
+                                                               "location":  "UnitTest",
+                                                               "latitude":  12.3456,
+                                                               "longitude":  65.4321,
+                                                               "imagePath":  null,
+                                                               "citizenName":  "Auto Seeded",
+                                                               "citizenEmail":  "citizen@civicpulse.com",
+                                                               "assignedToName":  null,
+                                                               "createdAt":  "2025-11-30T03:46:20.831539",
+                                                               "updatedAt":  "2025-11-30T03:46:20.831539",
+                                                               "resolvedAt":  null
+                                                           },
+                                                           {
+                                                               "id":  2,
+                                                               "title":  "E2E PowerShell Test Complaint",
+                                                               "description":  "Created by automated E2E PowerShell script",
+                                                               "category":  "Test",
+                                                               "status":  "PENDING",
+                                                               "department":  null,
+                                                               "location":  "UnitTest",
+                                                               "latitude":  12.3456,
+                                                               "longitude":  65.4321,
+                                                               "imagePath":  null,
+                                                               "citizenName":  "Auto Seeded",
+                                                               "citizenEmail":  "citizen@civicpulse.com",
+                                                               "assignedToName":  null,
+                                                               "createdAt":  "2025-11-30T03:55:57.409812",
+                                                               "updatedAt":  "2025-11-30T03:55:57.409812",
+                                                               "resolvedAt":  null
+                                                           }
+                                                       ],
+                                             "Count":  2
+                                         }
+                        },
+    "createComplaint":  {
+                            "Response":  {
+                                             "id":  2,
+                                             "title":  "E2E PowerShell Test Complaint",
+                                             "description":  "Created by automated E2E PowerShell script",
+                                             "category":  "Test",
+                                             "status":  "PENDING",
+                                             "department":  null,
+                                             "location":  "UnitTest",
+                                             "latitude":  12.3456,
+                                             "longitude":  65.4321,
+                                             "imagePath":  null,
+                                             "citizenName":  "Auto Seeded",
+                                             "citizenEmail":  "citizen@civicpulse.com",
+                                             "assignedToName":  null,
+                                             "createdAt":  "2025-11-30T03:55:57.4098117",
+                                             "updatedAt":  "2025-11-30T03:55:57.4098117",
+                                             "resolvedAt":  null
+                                         },
+                            "Success":  true
+                        },
+    "stepResults":  {
+                        "createComplaint":  {
+                                                "Response":  {
+                                                                 "id":  2,
+                                                                 "title":  "E2E PowerShell Test Complaint",
+                                                                 "description":  "Created by automated E2E PowerShell script",
+                                                                 "category":  "Test",
+                                                                 "status":  "PENDING",
+                                                                 "department":  null,
+                                                                 "location":  "UnitTest",
+                                                                 "latitude":  12.3456,
+                                                                 "longitude":  65.4321,
+                                                                 "imagePath":  null,
+                                                                 "citizenName":  "Auto Seeded",
+                                                                 "citizenEmail":  "citizen@civicpulse.com",
+                                                                 "assignedToName":  null,
+                                                                 "createdAt":  "2025-11-30T03:55:57.4098117",
+                                                                 "updatedAt":  "2025-11-30T03:55:57.4098117",
+                                                                 "resolvedAt":  null
+                                                             },
+                                                "Success":  true
+                                            },
+                        "adminComplaints":  {
+                                                "Count":  2,
+                                                "Success":  true,
+                                                "Response":  {
+                                                                 "value":  [
+                                                                               {
+                                                                                   "id":  1,
+                                                                                   "title":  "E2E PowerShell Test Complaint",
+                                                                                   "description":  "Created by automated E2E PowerShell script",
+                                                                                   "category":  "Test",
+                                                                                   "status":  "PENDING",
+                                                                                   "department":  null,
+                                                                                   "location":  "UnitTest",
+                                                                                   "latitude":  12.3456,
+                                                                                   "longitude":  65.4321,
+                                                                                   "imagePath":  null,
+                                                                                   "citizenName":  "Auto Seeded",
+                                                                                   "citizenEmail":  "citizen@civicpulse.com",
+                                                                                   "assignedToName":  null,
+                                                                                   "createdAt":  "2025-11-30T03:46:20.831539",
+                                                                                   "updatedAt":  "2025-11-30T03:46:20.831539",
+                                                                                   "resolvedAt":  null
+                                                                               },
+                                                                               {
+                                                                                   "id":  2,
+                                                                                   "title":  "E2E PowerShell Test Complaint",
+                                                                                   "description":  "Created by automated E2E PowerShell script",
+                                                                                   "category":  "Test",
+                                                                                   "status":  "PENDING",
+                                                                                   "department":  null,
+                                                                                   "location":  "UnitTest",
+                                                                                   "latitude":  12.3456,
+                                                                                   "longitude":  65.4321,
+                                                                                   "imagePath":  null,
+                                                                                   "citizenName":  "Auto Seeded",
+                                                                                   "citizenEmail":  "citizen@civicpulse.com",
+                                                                                   "assignedToName":  null,
+                                                                                   "createdAt":  "2025-11-30T03:55:57.409812",
+                                                                                   "updatedAt":  "2025-11-30T03:55:57.409812",
+                                                                                   "resolvedAt":  null
+                                                                               }
+                                                                           ],
+                                                                 "Count":  2
+                                                             }
+                                            },
+                        "health":  {
+                                       "error":  "The remote server returned an error: (403) Forbidden.",
+                                       "fallback":  {
+                                                        "error":  "The remote server returned an error: (403) Forbidden.",
+                                                        "success":  false
+                                                    },
+                                       "success":  false
+                                   },
+                        "citizenLogin":  {
+                                             "success":  true,
+                                             "token":  "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJjaXRpemVuQGNpdmljcHVsc2UuY29tIiwiaWF0IjoxNzY0NDU1MTU3LCJleHAiOjE3NjQ1NDE1NTd9.Iw6ItHjACF8Of9SyelQJF1lA8Nu3dX7eGYFVhhkRKLKww9pelBDYcHt-DSqYHQHCbarSD1hbqfk-Bkxnc22mYg",
+                                             "message":  "login"
+                                         },
+                        "adminLogin":  {
+                                           "success":  true,
+                                           "token":  "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbkBjaXZpY3B1bHNlLmNvbSIsImlhdCI6MTc2NDQ1NTE1NywiZXhwIjoxNzY0NTQxNTU3fQ.LAiUCdExfOmxCOpeMGy3-eSvsI5Ol_AiqEZ9vxGxqYO2bA3cPoISFfqvoswkJTnN5DGHIFJ9MouVlsZJLzICVA",
+                                           "message":  "login"
+                                       }
+                    },
+    "baseUrl":  "http://localhost:8080",
+    "startedAt":  "2025-11-30T03:55:57.5275574+05:30",
+    "adminLogin":  {
+                       "email":  "admin@civicpulse.com",
+                       "tokenPresent":  true,
+                       "details":  {
+                                       "success":  true,
+                                       "token":  "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbkBjaXZpY3B1bHNlLmNvbSIsImlhdCI6MTc2NDQ1NTE1NywiZXhwIjoxNzY0NTQxNTU3fQ.LAiUCdExfOmxCOpeMGy3-eSvsI5Ol_AiqEZ9vxGxqYO2bA3cPoISFfqvoswkJTnN5DGHIFJ9MouVlsZJLzICVA",
+                                       "message":  "login"
+                                   }
+                   },
+    "citizenLogin":  {
+                         "email":  "citizen@civicpulse.com",
+                         "tokenPresent":  true,
+                         "details":  {
+                                         "success":  true,
+                                         "token":  "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJjaXRpemVuQGNpdmljcHVsc2UuY29tIiwiaWF0IjoxNzY0NDU1MTU3LCJleHAiOjE3NjQ1NDE1NTd9.Iw6ItHjACF8Of9SyelQJF1lA8Nu3dX7eGYFVhhkRKLKww9pelBDYcHt-DSqYHQHCbarSD1hbqfk-Bkxnc22mYg",
+                                         "message":  "login"
+                                     }
+                     }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+build/
+/.idea/
+/out/
+backend/target/
+/coverage/
+*.log
+.env
+/.vscode/settings.json
+npm-debug.log*
+pnpm-lock.yaml
+/.DS_Store

@@ -1,0 +1,6 @@
+﻿{
+    "token":  "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZXN0Y2l0aXplbkBleGFtcGxlLmNvbSIsImlhdCI6MTc2NDY1MjM0NiwiZXhwIjoxNzY0NzM4NzQ2fQ.aRaJQPNDaXfKL-lD94MhwcoLQFEGlPDjMXBuh-2d0h9O_1yU8qnh37Bnm7tZkeYGmQ1pgajaPKubgRXVLJZgRw",
+    "role":  "CITIZEN",
+    "userId":  1,
+    "message":  "Registration successful"
+}

@@ -1,0 +1,41 @@
+version: '3.8'
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: civicpulse_db
+      MYSQL_USER: civicpulse_user
+      MYSQL_PASSWORD: CivicPulse@2024
+      MYSQL_ROOT_PASSWORD: root123
+    ports:
+      - '3306:3306'
+    volumes:
+      - db_data:/var/lib/mysql
+
+  backend:
+    build: ../backend
+    working_dir: /app
+    command: mvn spring-boot:run
+    ports:
+      - '8080:8080'
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/civicpulse_db?useSSL=false&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: civicpulse_user
+      SPRING_DATASOURCE_PASSWORD: CivicPulse@2024
+      JWT_SECRET: change_this_secret
+    depends_on:
+      - db
+
+  frontend:
+    image: node:18
+    working_dir: /workspace
+    volumes:
+      - ../frontend:/workspace
+    command: sh -c "npm install && npm run dev"
+    ports:
+      - '3000:3000'
+    depends_on:
+      - backend
+
+volumes:
+  db_data:
